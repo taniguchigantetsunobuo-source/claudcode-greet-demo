@@ -7,3 +7,9 @@ A tiny sample project for practicing the GitHub PR workflow.
 ```bash
 python greet.py World
 ```
+
+## Running tests
+
+```bash
+pytest
+```
